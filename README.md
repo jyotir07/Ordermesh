@@ -47,6 +47,7 @@ services/<svc>/app/      FastAPI app (config, models, schemas, service, routes, 
 services/<svc>/alembic/  Per-service migrations (run on container start)
 infra/postgres/          init script creating the 5 logical databases
 docker-compose.yml       Full stack
+index.html               Static landing page (self-contained; open directly in a browser)
 ```
 
 ## Running the stack
