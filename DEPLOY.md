@@ -83,8 +83,8 @@ docker compose version   # must be v2.24+ for the prod overlay
 ## Step 3 — Get the code
 
 ```bash
-git clone https://github.com/jyotir07/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/jyotir07/ordermesh.git
+cd ordermesh
 ```
 
 ---
